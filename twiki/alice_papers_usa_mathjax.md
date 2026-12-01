@@ -1,7 +1,7 @@
 |*Group*|*Title*|*System*|*arXiv*|*Inspire*|*Journal*|*N*|
 |:---:  |:---:  |:---:  |:---:  |:---:  |:---:  |:---:  |
 |HF|Probing flavor effects in the QCD parton shower using \\(\mathbf\{\{\rm D\}^0\}\\)-tagged jet angularities in proton\\(-\\)proton collisions at \\(\mathbf\{ \sqrt\{s\} = 5.02\}\\) TeV|pp|[2606.20028](http://arxiv.org/abs/2606.20028v1)|[3170336](https://inspirehep.net/literature/3170336)|Submitted|110|
-|EM|Evidence for parton energy loss in oxygen\\(-\\)oxygen collisions at \\(\mathbf\{\sqrt\{s_\{\rm NN\}\}=5.36\}\\) TeV|OO,pO,pp|[2606.19967](http://arxiv.org/abs/2606.19967v2)|[3170323](https://inspirehep.net/literature/3170323)|Submitted|109|
+|EM|Evidence for parton energy loss in oxygen\\(-\\)oxygen collisions at \\(\mathbf\{\sqrt\{s_\{\rm NN\}\}=5.36\}\\) TeV|OO,pO,pp|[2606.19967](http://arxiv.org/abs/2606.19967v2)|[3170323](https://inspirehep.net/literature/3170323)|[Phys. Rev. Lett. 137](https://doi.org/10.1103/d4vl-88fl)|109|
 |JE|Energy-energy correlators in p-Pb collisions at \\(\sqrt\{s_\{\rm NN\}\} = 5.02\\) TeV|pp,pPb|[2606.18143](http://arxiv.org/abs/2606.18143v1)|[3169392](https://inspirehep.net/literature/3169392)|Submitted|108|
 |JE|Probing jet evolution with charged energy correlators in small systems|pp,pPb|[2606.18093](http://arxiv.org/abs/2606.18093v1)|[3169393](https://inspirehep.net/literature/3169393)|Submitted|107|
 |CF|\\(\mathbf\{\textbf\{K\}^\{0\}_\{\textbf\{S\}\}\}-\mathbf\{\textbf\{K\}^\{0\}_\{\textbf\{S\}\}\}\\) femtoscopy in Pb\\(-\\)Pb collisions at \\(\mathbf\{\sqrt\{\textit\{s\}_\{\rm NN\}\} = 5.02\}\\) TeV at the LHC|PbPb|[2605.02321](http://arxiv.org/abs/2605.02321v1)|[3151442](https://inspirehep.net/literature/3151442)|Submitted|106|

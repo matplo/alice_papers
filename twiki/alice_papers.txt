@@ -1,4 +1,4 @@
-   * Generated on 2026-Dec-02 08:11 CET  .
+   * Generated on 2026-Dec-02 17:08 CET  .
 %TABLE{columnwidths="5%,65%,5%,5%,5%,15%"}%
 |*Group*|*Title*|*System*|*arXiv*|*Inspire*|*Journal*|*N*|
 |LF|Observation of the $Λ(1520)$ suppression in Pb-Pb collisions at $\sqrt{s_{\rm NN}} = 5.02$ !TeV|%RED%PbPb%ENDCOLOR%|[[http://arxiv.org/abs/2611.17010v1][2611.17010]]|[[https://inspirehep.net/literature/3228179][3228179]]|%RED%Submitted%ENDCOLOR%|581|
@@ -13,7 +13,7 @@
 |CF|Multiplicity dependence of the size of the common hadron emission source in pp collisions at the LHC|pp|[[http://arxiv.org/abs/2606.28098v1][2606.28098]]|[[https://inspirehep.net/literature/3174083][3174083]]|%RED%Submitted%ENDCOLOR%|572|
 |LF|Precision mass measurements of multistrange baryons and their antiparticles|pp|[[http://arxiv.org/abs/2606.20144v1][2606.20144]]|[[https://inspirehep.net/literature/3170328][3170328]]|%RED%Submitted%ENDCOLOR%|571|
 |JE|Modification of jet-energy flow in heavy-ion collisions|pp,%RED%PbPb%ENDCOLOR%|[[http://arxiv.org/abs/2606.20061v1][2606.20061]]|[[https://inspirehep.net/literature/3170339][3170339]]|%RED%Submitted%ENDCOLOR%|570|
-|HF|Probing flavor effects in the QCD parton shower using $\mathbf{{\rm D}^0}$-tagged jet angularities in proton$-$proton collisions at $\mathbf{ \sqrt{s} = 5.02}$ !TeV|pp|[[http://arxiv.org/abs/2606.20028v1][2606.20028]]|[[https://inspirehep.net/literature/3170336][3170336]]|%RED%Submitted%ENDCOLOR%|569|
+|HF|Probing flavor effects in the QCD parton shower using $\mathbf{{\rm D}^0}$-tagged jet angularities in proton$-$proton collisions at $\mathbf{ \sqrt{s} = 5.02}$ !TeV|pp|[[http://arxiv.org/abs/2606.20028v1][2606.20028]]|[[https://inspirehep.net/literature/3170336][3170336]]|%GREEN%[[https://doi.org/10.1103/6p68-6dpq][Phys. Rev. D 114]]%ENDCOLOR%|569|
 |EM|Evidence for parton energy loss in oxygen$-$oxygen collisions at $\mathbf{\sqrt{s_{\rm NN}}=5.36}$ !TeV|OO,pO,pp|[[http://arxiv.org/abs/2606.19967v2][2606.19967]]|[[https://inspirehep.net/literature/3170323][3170323]]|%GREEN%[[https://doi.org/10.1103/d4vl-88fl][Phys. Rev. Lett. 137]]%ENDCOLOR%|568|
 |JE|Energy-energy correlators in p-Pb collisions at $\sqrt{s_{\rm NN}} = 5.02$ !TeV|pp,%BLUE%pPb%ENDCOLOR%|[[http://arxiv.org/abs/2606.18143v1][2606.18143]]|[[https://inspirehep.net/literature/3169392][3169392]]|%RED%Submitted%ENDCOLOR%|567|
 |JE|Probing jet evolution with charged energy correlators in small systems|pp,%BLUE%pPb%ENDCOLOR%|[[http://arxiv.org/abs/2606.18093v1][2606.18093]]|[[https://inspirehep.net/literature/3169393][3169393]]|%RED%Submitted%ENDCOLOR%|566|

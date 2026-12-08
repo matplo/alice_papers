@@ -1,4 +1,4 @@
-   * Generated on 2026-Dec-08 01:01 CET  .
+   * Generated on 2026-Dec-08 09:06 CET  .
 %TABLE{columnwidths="5%,65%,5%,5%,5%,15%"}%
 |*Group*|*Title*|*System*|*arXiv*|*Inspire*|*Journal*|*N*|
 |LF|Observation of the $Λ(1520)$ suppression in Pb-Pb collisions at $\sqrt{s_{\rm NN}} = 5.02$ !TeV|%RED%PbPb%ENDCOLOR%|[[http://arxiv.org/abs/2611.17010v1][2611.17010]]|[[https://inspirehep.net/literature/3228179][3228179]]|%RED%Submitted%ENDCOLOR%|581|
@@ -56,7 +56,7 @@
 |LF|Study of $\langle p_{\rm T} \rangle$ and its higher moments, and extraction of the speed of sound in Pb-Pb collisions with ALICE|%RED%PbPb%ENDCOLOR%|[[http://arxiv.org/abs/2506.10394v2][2506.10394]]|[[https://inspirehep.net/literature/2933773][2933773]]|%GREEN%[[https://doi.org/10.1007/JHEP11(2025)076][JHEP 11]]%ENDCOLOR%|529|
 |CF|Femtoscopic study of the proton-proton and proton-deuteron systems in heavy-ion collisions at the LHC|%RED%PbPb%ENDCOLOR%|[[http://arxiv.org/abs/2505.01061v2][2505.01061]]|[[https://inspirehep.net/literature/2917986][2917986]]|%GREEN%[[https://doi.org/10.1016/j.physletb.2025.139921][Phys. Lett. B 871]]%ENDCOLOR%|528|
 |CF|Long-range transverse momentum correlations and radial flow in Pb$-$Pb collisions at the LHC with ALICE|%RED%PbPb%ENDCOLOR%|[[http://arxiv.org/abs/2504.04796v2][2504.04796]]|[[https://inspirehep.net/literature/2908602][2908602]]|%GREEN%[[https://doi.org/10.1103/l36g-6f46][Phys. Rev. Lett. 136]]%ENDCOLOR%|527|
-|HF|Energy-energy correlators in charm-tagged jets in proton-proton collisions at $\mathbf{\sqrt{s} = 13}$ !TeV|pp|[[http://arxiv.org/abs/2504.03431v1][2504.03431]]|[[https://inspirehep.net/literature/2907937][2907937]]|%RED%Submitted%ENDCOLOR%|526|
+|HF|Energy-energy correlators in charm-tagged jets in proton-proton collisions at $\mathbf{\sqrt{s} = 13}$ !TeV|pp|[[http://arxiv.org/abs/2504.03431v1][2504.03431]]|[[https://inspirehep.net/literature/2907937][2907937]]|%GREEN%[[https://doi.org/10.1103/y4fg-ltwl][Phys. Rev. Lett. 137]]%ENDCOLOR%|526|
 |HF|D$^{0}$-meson-tagged jet axes difference in proton-proton collisions at $\mathbf{\sqrt{\textit{s}} = 5.02}$ !TeV|pp|[[http://arxiv.org/abs/2504.02571v2][2504.02571]]|[[https://inspirehep.net/literature/2907593][2907593]]|%GREEN%[[https://doi.org/10.1103/nt4q-7t77][Phys. Rev. D 112]]%ENDCOLOR%|525|
 |LF|Centrality dependence of charged-particle pseudorapidity density at midrapidity in Pb-Pb collisions at $\mathbf{\sqrt{\textit{s}_{\rm NN}} = 5.36}$ !TeV|%RED%PbPb%ENDCOLOR%|[[http://arxiv.org/abs/2504.02505v2][2504.02505]]|[[https://inspirehep.net/literature/2907584][2907584]]|%RED%Submitted%ENDCOLOR%|524|
 |CF|Observation of deuteron and antideuteron formation from resonance-decay nucleons|pp|[[http://arxiv.org/abs/2504.02393v2][2504.02393]]|[[https://inspirehep.net/literature/2907586][2907586]]|%GREEN%[[https://doi.org/10.1038/s41586-025-09775-5][Nature 648]]%ENDCOLOR%|523|

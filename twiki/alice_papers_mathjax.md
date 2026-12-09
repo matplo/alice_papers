@@ -10,6 +10,8 @@ Table of publications
 
 |*Group*|*Title*|*System*|*arXiv*|*Inspire*|*Journal*|*N*|
 |:---:  |:---:  |:---:  |:---:  |:---:  |:---:  |:---:  |
+|CF|Measurement of higher-order cumulants of the net-proton number in proton-proton collisions at \\(\sqrt\{s\}\\) = 13 TeV at the LHC|pp|[2612.07579](http://arxiv.org/abs/2612.07579v1){: target="_blank"}|[3238040](https://inspirehep.net/literature/3238040){: target="_blank"}|Submitted|583|
+|LF|Multiplicity-dependent production of \\(\pi^\{\pm\}\\), K\\(^\{\pm\}\\), and p(\\(\rm\overline\{p\}\\)) in pp collisions at \\(\sqrt\{s\} = 13.6\\) TeV|pp|[2612.07558](http://arxiv.org/abs/2612.07558v1){: target="_blank"}|[3238214](https://inspirehep.net/literature/3238214){: target="_blank"}|Submitted|582|
 |LF|Observation of the \\(\Lambda(1520)\\) suppression in Pb-Pb collisions at \\(\sqrt\{s_\{\rm NN\}\} = 5.02\\) TeV|PbPb|[2611.17010](http://arxiv.org/abs/2611.17010v1){: target="_blank"}|[3228179](https://inspirehep.net/literature/3228179){: target="_blank"}|Submitted|581|
 |CF|Correlations and fluctuations of flow with event shape engineering in Pb-Pb and Xe-Xe collisions at the LHC|XeXe,PbPb|[2611.08473](http://arxiv.org/abs/2611.08473v1){: target="_blank"}|[3225491](https://inspirehep.net/literature/3225491){: target="_blank"}|Submitted|580|
 |CP|Exploring the limit of partonic collectivity in small collision systems at the LHC|pp,pPb|[2611.08327](http://arxiv.org/abs/2611.08327v1){: target="_blank"}|[3225754](https://inspirehep.net/literature/3225754){: target="_blank"}|Submitted|579|

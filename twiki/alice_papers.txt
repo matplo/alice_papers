@@ -1,4 +1,4 @@
-   * Generated on 2026-Dec-10 16:41 CET  .
+   * Generated on 2026-Dec-11 00:38 CET  .
 %TABLE{columnwidths="5%,65%,5%,5%,5%,15%"}%
 |*Group*|*Title*|*System*|*arXiv*|*Inspire*|*Journal*|*N*|
 |CF|Measurement of higher-order cumulants of the net-proton number in proton-proton collisions at $\sqrt{s}$ = 13 !TeV at the LHC|pp|[[http://arxiv.org/abs/2612.07579v1][2612.07579]]|[[https://inspirehep.net/literature/3238040][3238040]]|%RED%Submitted%ENDCOLOR%|583|
